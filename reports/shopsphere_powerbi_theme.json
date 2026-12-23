@@ -1,0 +1,89 @@
+{
+  "name": "ShopSphere Minimalist Blue",
+  "dataColors": [
+    "#1D63ED",
+    "#0083C3",
+    "#D91A4F",
+    "#D97706",
+    "#7C3AED",
+    "#0D9488",
+    "#3B82F6",
+    "#64748B"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#111827",
+  "tableAccent": "#1D63ED",
+  "good": "#0D9488",
+  "neutral": "#F59E0B",
+  "bad": "#DC2626",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#111827"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 9,
+      "color": "#6B7280"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Bold",
+      "fontSize": 22,
+      "color": "#111827"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 10,
+      "color": "#374151"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } }, "radius": 6 }],
+        "dropShadow": [{ "show": false }],
+        "visualHeader": [{ "show": true, "background": { "solid": { "color": "#FFFFFF" } }, "foreground": { "solid": { "color": "#6B7280" } } }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F3F4F6" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "color": { "solid": { "color": "#111827" } }, "fontSize": 22, "fontFamily": "Segoe UI Bold" }],
+        "categoryLabels": [{ "color": { "solid": { "color": "#6B7280" } }, "fontSize": 9, "fontFamily": "Segoe UI" }],
+        "background": [{ "color": { "solid": { "color": "#FAFAFB" } } }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E5E7EB" } }, "radius": 6 }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{ "strokeWidth": 2.5, "lineChartType": "smooth" }],
+        "categoryAxis": [{ "gridlineShow": false, "labelColor": { "solid": { "color": "#6B7280" } } }],
+        "valueAxis": [{ "gridlineShow": true, "gridlineColor": { "solid": { "color": "#F1F5F9" } }, "labelColor": { "solid": { "color": "#6B7280" } } }]
+      }
+    },
+    "clusteredColumnChart": {
+      "*": {
+        "categoryAxis": [{ "gridlineShow": false, "labelColor": { "solid": { "color": "#374151" } } }],
+        "valueAxis": [{ "gridlineShow": true, "gridlineColor": { "solid": { "color": "#F1F5F9" } }, "labelColor": { "solid": { "color": "#6B7280" } } }]
+      }
+    },
+    "clusteredBarChart": {
+      "*": {
+        "categoryAxis": [{ "gridlineShow": false, "labelColor": { "solid": { "color": "#374151" } } }],
+        "valueAxis": [{ "gridlineShow": true, "gridlineColor": { "solid": { "color": "#F1F5F9" } }, "labelColor": { "solid": { "color": "#6B7280" } } }]
+      }
+    },
+    "pieChart": {
+      "*": {
+        "labels": [{ "show": true, "labelStyle": "Data value, percent of total", "color": { "solid": { "color": "#4B5563" } }, "fontSize": 9 }],
+        "legend": [{ "show": true, "position": "RightCenter", "labelColor": { "solid": { "color": "#374151" } } }]
+      }
+    }
+  }
+}

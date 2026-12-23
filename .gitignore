@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Testing & Caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local SQLite database cache (optional: regenerate via main.py)
+*.db-journal
+*.db-wal

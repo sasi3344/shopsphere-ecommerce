@@ -1,0 +1,9 @@
+product_id,product_name,category,brand,unit_price,stock_quantity,rejection_reason
+PROD136,Milton Memory Foam Pillow v2,Home & Kitchen,Milton,7399.0,190,DUPLICATE_PRODUCT_ID
+PROD137,Nykaa Keratin Shampoo 500ml,Beauty & Personal Care,Nykaa,999.0,26,DUPLICATE_PRODUCT_ID
+PROD160,Classmate SQL Mastery Guide,Books & Stationery,Classmate,900.0,75,DUPLICATE_PRODUCT_ID
+PROD122,Pigeon Non-Stick Cookware Set,Home & Kitchen,Pigeon,2949.0,84,DUPLICATE_PRODUCT_ID
+PROD167,Classmate Python for Data Analysis,Books & Stationery,Classmate,1150.0,79,DUPLICATE_PRODUCT_ID
+PROD140,Tata Quinoa Organic 1kg v2,Grocery & Gourmet,Tata,899.0,290,DUPLICATE_PRODUCT_ID
+PROD108,Hawkins Coffee Maker Drip,Home & Kitchen,Hawkins,5800.0,209,DUPLICATE_PRODUCT_ID
+PROD091,True Elements Raw Honey 500g v2,Grocery & Gourmet,True Elements,1050.0,70,DUPLICATE_PRODUCT_ID

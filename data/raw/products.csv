@@ -1,0 +1,209 @@
+product_id,product_name,category,brand,unit_price,stock_quantity
+PROD001,LG Tablet 10.5-inch,Electronics,LG,41199.0,41
+PROD002,Roadster Linen Trousers,Fashion,Roadster,899.0,76
+PROD003,Cello Coffee Maker Drip,Home & Kitchen,Cello,3450.0,262
+PROD004,Minimalist Body Lotion 400ml,Beauty & Personal Care,Minimalist,3199.0,212
+PROD005,Decathlon Resistance Bands Set,Sports & Fitness,Decathlon,5750.0,49
+PROD006,Penguin Acrylic Paint Set 12,Books & Stationery,,799.0,135
+PROD007,Bru Matcha Powder 100g,Grocery & Gourmet,Bru,200.0,85
+PROD008,Samsung Mechanical Keyboard,Electronics,Samsung,23500.0,41
+PROD009,Levis Hooded Sweatshirt,Fashion,Levis,949.0,170
+PROD010,Philips Air Fryer 4.2L,Home & Kitchen,Philips,5349.0,73
+PROD011,Nivea Electric Toothbrush,Beauty & Personal Care,Nivea,1649.0,11
+PROD012,Yonex Foam Roller,Sports & Fitness,Yonex,3249.0,149
+PROD013,Rupa Financial Literacy Handbook,Books & Stationery,Rupa,1349.0,100
+PROD014,Tata Quinoa Organic 1kg,Grocery & Gourmet,Tata,950.0,42
+PROD015,Samsung USB-C Hub 7-in-1,Electronics,Samsung,32699.0,320
+PROD016,Allen Solly Denim Jacket,Fashion,Allen Solly,699.0,317
+PROD017,Solimo Steam Iron 1600W,Home & Kitchen,Solimo,1300.0,304
+PROD018,Nykaa Aloe Vera Gel,Beauty & Personal Care,Nykaa,1999.0,159
+PROD019,Decathlon Tennis Balls Pack of 3,Sports & Fitness,Decathlon,2299.0,281
+PROD020,Oxford Planner 2026,Books & Stationery,Oxford,499.0,136
+PROD021,Dabur Basmati Rice Aged 5kg,Grocery & Gourmet,Dabur,799.0,216
+PROD022,OnePlus Wireless Earbuds Pro,Electronics,OnePlus,899.0,9
+PROD023,Roadster Hooded Sweatshirt,Fashion,Roadster,1799.0,192
+PROD024,Prestige Non-Stick Cookware Set,Home & Kitchen,Prestige,3049.0,203
+PROD025,Minimalist Sunscreen SPF 50,Beauty & Personal Care,Minimalist,2200.0,219
+PROD026,Strauss Football Size 5,Sports & Fitness,Strauss,1399.0,119
+PROD027,Oxford Data Engineering Fundamentals,Books & Stationery,Oxford,1149.0,155
+PROD028,Slurrp Basmati Rice Aged 5kg,Grocery & Gourmet,Slurrp,399.0,120
+PROD029,boAt LED Monitor 24-inch,Electronics,boAt,15249.0,194
+PROD030,Fabindia Slim Fit Jeans,Fashion,Fabindia,699.0,41
+PROD031,Prestige Induction Cooktop,Home & Kitchen,Prestige,7349.0,48
+PROD032,Plum Keratin Shampoo 500ml,Beauty & Personal Care,Plum,299.0,301
+PROD033,Adidas Foam Roller,Sports & Fitness,Adidas,2350.0,2
+PROD034,Classmate Data Engineering Fundamentals,Books & Stationery,,349.0,226
+PROD035,Saffola Arabica Filter Coffee 500g,Grocery & Gourmet,Saffola,1800.0,28
+PROD036,HP Fast Charger 65W,Electronics,HP,22649.0,196
+PROD037,Roadster Printed Saree,Fashion,Roadster,5100.0,69
+PROD038,Milton Memory Foam Pillow,Home & Kitchen,Milton,7299.0,110
+PROD039,Nykaa Vitamin C Serum 30ml,Beauty & Personal Care,Nykaa,1100.0,239
+PROD040,Yonex Yoga Mat 6mm,Sports & Fitness,Yonex,5950.0,259
+PROD041,Rupa Fountain Pen Gift Set,Books & Stationery,Rupa,1200.0,64
+PROD042,Bru Dark Chocolate 70%,Grocery & Gourmet,Bru,1100.0,89
+PROD043,Samsung Fast Charger 65W,Electronics,Samsung,29850.0,71
+PROD044,Nike Sports Track Pants,Fashion,Nike,1800.0,13
+PROD045,Prestige Stainless Steel Bottle 1L,Home & Kitchen,Prestige,3449.0,111
+PROD046,Mamaearth Electric Toothbrush,Beauty & Personal Care,Mamaearth,3549.0,112
+PROD047,Nivia Cricket Bat Kashmir Willow,Sports & Fitness,Nivia,4550.0,292
+PROD048,Camlin Planner 2026,Books & Stationery,Camlin,249.0,212
+PROD049,Organic India Rolled Oats 1.2kg,Grocery & Gourmet,Organic India,350.0,282
+PROD050,Noise LED Monitor 24-inch,Electronics,Noise,35799.0,195
+PROD051,Fabindia Chino Shorts,Fashion,Fabindia,5349.0,316
+PROD052,Cello Coffee Maker Drip v2,Home & Kitchen,Cello,8050.0,73
+PROD053,Nykaa Night Repair Cream,Beauty & Personal Care,Nykaa,2300.0,50
+PROD054,Strauss Resistance Bands Set,Sports & Fitness,Strauss,4299.0,135
+PROD055,HarperCollins Whiteboard Marker Pack,Books & Stationery,HarperCollins,999.0,4
+PROD056,Saffola Raw Honey 500g,Grocery & Gourmet,Saffola,1899.0,166
+PROD057,Dell Fast Charger 65W,Electronics,Dell,21050.0,74
+PROD058,W Running Shoes,Fashion,W,4400.0,25
+PROD059,Prestige Stainless Steel Bottle 1L v2,Home & Kitchen,Prestige,3949.0,175
+PROD060,Lakme Electric Toothbrush,Beauty & Personal Care,Lakme,1100.0,104
+PROD061,Decathlon Football Size 5,Sports & Fitness,Decathlon,1049.0,167
+PROD062,Camlin Hardcover Notebook A5,Books & Stationery,Camlin,1450.0,92
+PROD063,Organic India Green Tea Leaves 250g,Grocery & Gourmet,Organic India,1049.0,320
+PROD064,OnePlus Portable SSD 1TB,Electronics,OnePlus,1449.0,89
+PROD065,Allen Solly Running Shoes,Fashion,Allen Solly,849.0,131
+PROD066,Prestige Electric Kettle 1.5L,Home & Kitchen,Prestige,2750.0,4
+PROD067,Lakme Aloe Vera Gel,Beauty & Personal Care,Lakme,1999.0,208
+PROD068,Yonex Tennis Balls Pack of 3,Sports & Fitness,Yonex,7450.0,149
+PROD069,Rupa Planner 2026,Books & Stationery,Rupa,500.0,91
+PROD070,Organic India Rolled Oats 1.2kg v2,Grocery & Gourmet,Organic India,850.0,233
+PROD071,HP USB-C Hub 7-in-1,Electronics,HP,13600.0,54
+PROD072,Nike Chino Shorts,Fashion,Nike,5350.0,250
+PROD073,Cello LED Desk Lamp,Home & Kitchen,Cello,6199.0,74
+PROD074,Nivea Hydrating Face Wash,Beauty & Personal Care,Nivea,3300.0,36
+PROD075,Yonex Cycling Helmet,Sports & Fitness,Yonex,1049.0,62
+PROD076,Camlin Hardcover Notebook A5 v2,Books & Stationery,Camlin,999.0,45
+PROD077,Slurrp Basmati Rice Aged 5kg v2,Grocery & Gourmet,Slurrp,1799.0,5
+PROD078,Sony Gaming Headset,Electronics,Sony,2649.0,151
+PROD079,Puma Slim Fit Jeans,Fashion,Puma,5599.0,225
+PROD080,Milton Stainless Steel Bottle 1L,Home & Kitchen,Milton,1650.0,85
+PROD081,Nykaa Hair Dryer 1800W,Beauty & Personal Care,Nykaa,349.0,53
+PROD082,Strauss Gym Duffle Bag,Sports & Fitness,Strauss,4899.0,238
+PROD083,Cello Desk Organizer Mesh,Books & Stationery,Cello,249.0,144
+PROD084,True Elements Raw Honey 500g,Grocery & Gourmet,True Elements,449.0,287
+PROD085,Noise Power Bank 20000mAh,Electronics,Noise,24400.0,180
+PROD086,Puma Ethnic Dupatta,Fashion,Puma,2599.0,43
+PROD087,Cello Glass Storage Container Set,Home & Kitchen,Cello,6750.0,181
+PROD088,Nivea Aloe Vera Gel,Beauty & Personal Care,Nivea,1199.0,8
+PROD089,Strauss Yoga Mat 6mm,Sports & Fitness,Strauss,2849.0,217
+PROD090,Classmate Desk Organizer Mesh,Books & Stationery,Classmate,500.0,111
+PROD091,True Elements Raw Honey 500g v2,Grocery & Gourmet,True Elements,1050.0,70
+PROD092,HP Smart Watch Ultra,Electronics,HP,17450.0,235
+PROD093,W Sunglasses UV400,Fashion,W,3399.0,309
+PROD094,Borosil Electric Kettle 1.5L,Home & Kitchen,Borosil,2800.0,288
+PROD095,Minimalist Night Repair Cream,Beauty & Personal Care,Minimalist,3249.0,75
+PROD096,Adidas Badminton Racket Carbon,Sports & Fitness,Adidas,5500.0,184
+PROD097,HarperCollins Financial Literacy Handbook,Books & Stationery,HarperCollins,1449.0,219
+PROD098,Bru Arabica Filter Coffee 500g,Grocery & Gourmet,Bru,649.0,198
+PROD099,OnePlus Fast Charger 65W,Electronics,OnePlus,9549.0,6
+PROD100,Roadster Running Shoes,Fashion,Roadster,3549.0,54
+PROD101,Sony Wireless Headphones WH-501,Electronics,Sony,5000.0,42
+PROD102,Plum Night Repair Cream,Beauty & Personal Care,Plum,1150.0,150
+PROD103,Cosco Resistance Bands Set,Sports & Fitness,Cosco,6950.0,148
+PROD104,HarperCollins Data Engineering Fundamentals,Books & Stationery,HarperCollins,949.0,295
+PROD105,Saffola Rolled Oats 1.2kg,Grocery & Gourmet,Saffola,249.0,161
+PROD106,Dell HD Webcam 1080p,Electronics,Dell,31349.0,224
+PROD107,Puma Canvas Sneakers,Fashion,Puma,3249.0,230
+PROD108,Hawkins Coffee Maker Drip,Home & Kitchen,Hawkins,5800.0,209
+PROD109,Nivea Beard Grooming Kit,Beauty & Personal Care,Nivea,1799.0,266
+PROD110,Cosco Gym Duffle Bag,Sports & Fitness,Cosco,3549.0,11
+PROD111,Cello Data Engineering Fundamentals,Books & Stationery,Cello,1000.0,168
+PROD112,Slurrp Green Tea Leaves 250g,Grocery & Gourmet,Slurrp,549.0,171
+PROD113,Dell Wireless Earbuds Pro,Electronics,Dell,35849.0,29
+PROD114,Nike Sunglasses UV400,Fashion,Nike,5599.0,285
+PROD115,Philips Dinner Set 18-Piece,Home & Kitchen,Philips,5900.0,229
+PROD116,Lakme Body Lotion 400ml,Beauty & Personal Care,Lakme,3449.0,319
+PROD117,Adidas Gym Duffle Bag,Sports & Fitness,Adidas,2799.0,118
+PROD118,HarperCollins SQL Mastery Guide,Books & Stationery,HarperCollins,199.0,166
+PROD119,Slurrp Arabica Filter Coffee 500g,Grocery & Gourmet,Slurrp,999.0,85
+PROD120,HP Smart Watch Ultra v2,Electronics,HP,25900.0,171
+PROD121,Allen Solly Denim Jacket v2,Fashion,Allen Solly,2749.0,10
+PROD122,Pigeon Non-Stick Cookware Set,Home & Kitchen,Pigeon,2949.0,84
+PROD123,Loreal Body Lotion 400ml,Beauty & Personal Care,Loreal,1450.0,53
+PROD124,HRX Cycling Helmet,Sports & Fitness,HRX,3650.0,259
+PROD125,Parker Data Engineering Fundamentals,Books & Stationery,Parker,150.0,298
+PROD126,Organic India Dark Chocolate 70%,Grocery & Gourmet,Organic India,1299.0,110
+PROD127,boAt Fast Charger 65W,Electronics,boAt,8550.0,213
+PROD128,Roadster Slim Fit Jeans,Fashion,Roadster,5099.0,187
+PROD129,Milton Non-Stick Cookware Set,Home & Kitchen,Milton,6349.0,168
+PROD130,Lakme Beard Grooming Kit,Beauty & Personal Care,Lakme,2299.0,157
+PROD131,Cosco Insulated Shaker Bottle,Sports & Fitness,Cosco,5699.0,280
+PROD132,Penguin Data Engineering Fundamentals,Books & Stationery,Penguin,1150.0,12
+PROD133,Slurrp Peanut Butter Unsweetened,Grocery & Gourmet,Slurrp,1949.0,37
+PROD134,Noise Gaming Headset,Electronics,Noise,23149.0,100
+PROD135,Levis Sunglasses UV400,Fashion,Levis,4149.0,256
+PROD136,Milton Memory Foam Pillow v2,Home & Kitchen,Milton,7399.0,190
+PROD137,Nykaa Keratin Shampoo 500ml,Beauty & Personal Care,Nykaa,999.0,26
+PROD138,Nivia Football Size 5,Sports & Fitness,Nivia,899.0,48
+PROD139,Rupa Python for Data Analysis,Books & Stationery,Rupa,1099.0,57
+PROD140,Tata Quinoa Organic 1kg v2,Grocery & Gourmet,Tata,899.0,290
+PROD141,Samsung Wireless Earbuds Pro,Electronics,Samsung,2350.0,272
+PROD142,W Chino Shorts,Fashion,W,1500.0,183
+PROD143,Milton Pressure Cooker 5L,Home & Kitchen,Milton,7999.0,5
+PROD144,Mamaearth Beard Grooming Kit,Beauty & Personal Care,Mamaearth,399.0,179
+PROD145,Boldfit Cycling Helmet,Sports & Fitness,Boldfit,5950.0,136
+PROD146,Cello Whiteboard Marker Pack,Books & Stationery,Cello,1499.0,69
+PROD147,Saffola Raw Honey 500g v2,Grocery & Gourmet,Saffola,250.0,87
+PROD148,OnePlus USB-C Hub 7-in-1,Electronics,OnePlus,41499.0,204
+PROD149,W Leather Belt,Fashion,W,3700.0,38
+PROD150,Milton Memory Foam Pillow v3,Home & Kitchen,Milton,8250.0,201
+PROD151,Lakme Aloe Vera Gel v2,Beauty & Personal Care,Lakme,1799.0,205
+PROD152,Boldfit Resistance Bands Set,Sports & Fitness,Boldfit,1500.0,102
+PROD153,Camlin SQL Mastery Guide,Books & Stationery,Camlin,1400.0,292
+PROD154,Slurrp Extra Virgin Olive Oil 1L,Grocery & Gourmet,Slurrp,799.0,9
+PROD155,OnePlus Gaming Headset,Electronics,OnePlus,23900.0,91
+PROD156,Levis Hooded Sweatshirt v2,Fashion,Levis,3950.0,284
+PROD157,Borosil Mixer Grinder 750W,Home & Kitchen,Borosil,8049.0,71
+PROD158,Minimalist Night Repair Cream v2,Beauty & Personal Care,Minimalist,2050.0,286
+PROD159,Yonex Gym Duffle Bag,Sports & Fitness,Yonex,5299.0,86
+PROD160,Classmate SQL Mastery Guide,Books & Stationery,Classmate,900.0,75
+PROD161,Tata Dark Chocolate 70%,Grocery & Gourmet,Tata,400.0,227
+PROD162,Sony Power Bank 20000mAh,Electronics,Sony,43049.0,138
+PROD163,W Chino Shorts v2,Fashion,W,1249.0,247
+PROD164,Hawkins Cotton Bedsheet Double,Home & Kitchen,Hawkins,4599.0,269
+PROD165,Nivea Body Lotion 400ml,Beauty & Personal Care,Nivea,2049.0,4
+PROD166,Yonex Resistance Bands Set,Sports & Fitness,Yonex,2149.0,103
+PROD167,Classmate Python for Data Analysis,Books & Stationery,Classmate,1150.0,79
+PROD168,Bru Roasted Almonds 500g,Grocery & Gourmet,Bru,499.0,311
+PROD169,boAt Portable SSD 1TB,Electronics,boAt,44349.0,119
+PROD170,W Chino Shorts v3,Fashion,W,3399.0,54
+PROD171,Solimo Stainless Steel Bottle 1L,Home & Kitchen,Solimo,5850.0,215
+PROD172,Minimalist Beard Grooming Kit,Beauty & Personal Care,Minimalist,1249.0,270
+PROD173,Boldfit Adjustable Dumbbell Set,Sports & Fitness,Boldfit,7399.0,83
+PROD174,Penguin Hardcover Notebook A5,Books & Stationery,Penguin,1049.0,276
+PROD175,Bru Green Tea Leaves 250g,Grocery & Gourmet,Bru,1850.0,28
+PROD176,LG Tablet 10.5-inch v2,Electronics,LG,21350.0,10
+PROD177,Puma Ethnic Dupatta v2,Fashion,Puma,1549.0,312
+PROD178,Borosil Stainless Steel Bottle 1L,Home & Kitchen,Borosil,649.0,61
+PROD179,Nivea Beard Grooming Kit v2,Beauty & Personal Care,Nivea,949.0,54
+PROD180,Cosco Insulated Shaker Bottle v2,Sports & Fitness,Cosco,3550.0,317
+PROD181,Camlin Financial Literacy Handbook,Books & Stationery,Camlin,899.0,57
+PROD182,Borges Matcha Powder 100g,Grocery & Gourmet,Borges,749.0,48
+PROD183,Dell Power Bank 20000mAh,Electronics,Dell,17249.0,62
+PROD184,W Sunglasses UV400 v2,Fashion,W,5699.0,59
+PROD185,Borosil Air Fryer 4.2L,Home & Kitchen,Borosil,7449.0,162
+PROD186,Mamaearth Sunscreen SPF 50,Beauty & Personal Care,Mamaearth,2599.0,200
+PROD187,Strauss Gym Duffle Bag v2,Sports & Fitness,Strauss,2500.0,11
+PROD188,HarperCollins Indian History Anthology,Books & Stationery,HarperCollins,999.0,133
+PROD189,Borges Dark Chocolate 70%,Grocery & Gourmet,Borges,1349.0,208
+PROD190,boAt Wireless Earbuds Pro,Electronics,boAt,31950.0,95
+PROD191,Allen Solly Linen Trousers,Fashion,Allen Solly,1899.0,106
+PROD192,Prestige Air Fryer 4.2L,Home & Kitchen,Prestige,8450.0,94
+PROD193,Mamaearth Hydrating Face Wash,Beauty & Personal Care,Mamaearth,1450.0,128
+PROD194,Boldfit Tennis Balls Pack of 3,Sports & Fitness,Boldfit,3899.0,231
+PROD195,Camlin Whiteboard Marker Pack,Books & Stationery,Camlin,1399.0,257
+PROD196,True Elements Extra Virgin Olive Oil 1L,Grocery & Gourmet,True Elements,1399.0,267
+PROD197,OnePlus Bluetooth Speaker,Electronics,OnePlus,11549.0,276
+PROD198,Roadster Formal Oxford Shirt,Fashion,Roadster,1249.0,14
+PROD199,Milton Stainless Steel Bottle 1L v2,Home & Kitchen,Milton,7599.0,224
+PROD200,Minimalist Hair Dryer 1800W,Beauty & Personal Care,Minimalist,1649.0,320
+PROD136,Milton Memory Foam Pillow v2,Home & Kitchen,Milton,7399.0,190
+PROD137,Nykaa Keratin Shampoo 500ml,Beauty & Personal Care,Nykaa,999.0,26
+PROD160,Classmate SQL Mastery Guide,Books & Stationery,Classmate,900.0,75
+PROD122,Pigeon Non-Stick Cookware Set,Home & Kitchen,Pigeon,2949.0,84
+PROD167,Classmate Python for Data Analysis,Books & Stationery,Classmate,1150.0,79
+PROD140,Tata Quinoa Organic 1kg v2,Grocery & Gourmet,Tata,899.0,290
+PROD108,Hawkins Coffee Maker Drip,Home & Kitchen,Hawkins,5800.0,209
+PROD091,True Elements Raw Honey 500g v2,Grocery & Gourmet,True Elements,1050.0,70

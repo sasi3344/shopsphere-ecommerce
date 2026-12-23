@@ -1,0 +1,31 @@
+customer_id,customer_name,email,mobile_number,city,registration_date,email_valid,mobile_raw,mobile_valid,rejection_reason
+CUST0893,Varun Singh,varun.singh893@gmail.com,6065120704,Mumbai,2023-02-22,True,+91-6065120704,True,DUPLICATE_CUSTOMER_ID
+CUST0986,Sai Mishra,sai.mishra986@rediffmail.com,9833321160,Kolkata,2024-07-29,True,+91 98333 21160,True,DUPLICATE_CUSTOMER_ID
+CUST0061,Nikhil Iyer,nikhil.iyer61@outlook.com,6627204653,Unknown,2024-10-04,True,+91-6627204653,True,DUPLICATE_CUSTOMER_ID
+CUST0011,Sneha Ghosh,sneha.ghosh11@yahoo.in,8969653287,Chennai,2023-10-12,True,8969653287,True,DUPLICATE_CUSTOMER_ID
+CUST0162,Ishaan Bansal,ishaan.bansal162@shopsphere.in,7794738347,Bengaluru,2024-08-14,True,+91 77947 38347,True,DUPLICATE_CUSTOMER_ID
+CUST0881,Siddharth Verma,siddharth.verma881@gmail.com,8620175370,Chennai,2023-07-06,True,8620175370,True,DUPLICATE_CUSTOMER_ID
+CUST0428,Meera Malhotra,meera.malhotra428@rediffmail.com,8037589975,Hyderabad,2025-08-05,True,+91-8037589975,True,DUPLICATE_CUSTOMER_ID
+CUST0778,Divya Kumar,divya.kumar778@yahoo.in,8713915596,Kolkata,2023-11-18,True,+91-8713915596,True,DUPLICATE_CUSTOMER_ID
+CUST0832,Priya Banerjee,priya.banerjee832@gmail.com,8172232971,Chandigarh,2023-05-15,True,+91-8172232971,True,DUPLICATE_CUSTOMER_ID
+CUST0717,Rohan Deshmukh,rohan.deshmukh717@gmail.com,8474929751,Bengaluru,2023-04-22,True,8474929751,True,DUPLICATE_CUSTOMER_ID
+CUST0942,Sai Patil,sai.patil942@shopsphere.in,9274220912,Jaipur,2024-02-12,True,+91 92742 20912,True,DUPLICATE_CUSTOMER_ID
+CUST0052,Rohan Banerjee,rohan.banerjee52@gmail.com,7201632870,Hyderabad,2023-10-26,True,7201632870,True,DUPLICATE_CUSTOMER_ID
+CUST0081,Anjali Jain,anjali.jain81@shopsphere.in,9774964990,Delhi,2024-10-19,True,9774964990,True,DUPLICATE_CUSTOMER_ID
+CUST0328,Saanvi Iyer,saanvi.iyer328@outlook.com,7524191380,Kochi,2025-02-06,True,7524191380,True,DUPLICATE_CUSTOMER_ID
+CUST0114,Kunal Bose,kunal.bose114@outlook.com,8171236851,Mumbai,2025-07-13,True,+91 81712 36851,True,DUPLICATE_CUSTOMER_ID
+CUST0346,Nikhil Joshi,nikhil.joshi346@shopsphere.in,9029667066,Hyderabad,2023-04-24,True,+91 90296 67066,True,DUPLICATE_CUSTOMER_ID
+CUST0220,Arvind Sharma,arvind.sharma220@shopsphere.in,7301657120,Bengaluru,2024-01-03,True,+91-7301657120,True,DUPLICATE_CUSTOMER_ID
+CUST0884,Ishaan Iyer,ishaan.iyer884@outlook.com,,Chennai,2024-06-21,True,98765,False,DUPLICATE_CUSTOMER_ID
+CUST0737,Aadhya Sharma,aadhya.sharma737@outlook.com,8279852401,Chennai,2023-09-22,True,82798-52401,True,DUPLICATE_CUSTOMER_ID
+CUST0953,Divya Singh,divya.singh953@outlook.com,9683890309,Delhi,2023-02-07,True,+91 96838 90309,True,DUPLICATE_CUSTOMER_ID
+CUST0188,Krishna Choudhary,krishna.choudhary188@rediffmail.com,7583132370,Chandigarh,2023-12-23,True,+91-7583132370,True,DUPLICATE_CUSTOMER_ID
+CUST0929,Aishwarya Khanna,aishwarya.khanna929@shopsphere.in,8974121820,Kolkata,2025-05-24,True,+91-8974121820,True,DUPLICATE_CUSTOMER_ID
+CUST0900,Ananya Iyer,ananya.iyer900@yahoo.in,9495450892,Ahmedabad,2024-01-25,True,+91-9495450892,True,DUPLICATE_CUSTOMER_ID
+CUST0356,Nandini Mishra,nandini.mishra356@rediffmail.com,7252500292,Delhi,2024-09-25,True,07252500292,True,DUPLICATE_CUSTOMER_ID
+CUST0990,Tanvi Ghosh,tanvi.ghosh990@rediffmail.com,7195256904,Delhi,2024-12-02,True,7195256904,True,DUPLICATE_CUSTOMER_ID
+CUST0818,Vikram Mishra,vikram.mishra818@gmail.com,6801722601,Hyderabad,2024-02-05,True,+91 6801722601,True,DUPLICATE_CUSTOMER_ID
+CUST0671,Aarav Chatterjee,aarav.chatterjee671@gmail.com,6585174328,Kolkata,2025-03-24,True,+91 6585174328,True,DUPLICATE_CUSTOMER_ID
+CUST0703,Kavya Kaur,kavya.kaur703@rediffmail.com,,Kolkata,2024-06-26,True,98765,False,DUPLICATE_CUSTOMER_ID
+CUST0603,Meera Reddy,meera.reddy603@gmail.com,6162249998,Bengaluru,2024-10-01,True,+91 6162249998,True,DUPLICATE_CUSTOMER_ID
+CUST0266,Suresh Bose,suresh.bose266@shopsphere.in,8999650477,Mumbai,2023-09-28,True,+91 8999650477,True,DUPLICATE_CUSTOMER_ID
